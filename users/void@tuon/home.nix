@@ -132,7 +132,6 @@
     fontforge-gtk
     gcli
     jfrog-cli
-    keepass
     keepassxc
     leiningen
     neovide

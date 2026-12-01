@@ -118,7 +118,6 @@
     cloc
     dmenu
     gcli
-    keepass
     keepassxc
     nixgl.auto.nixGLDefault
     nodejs_latest

@@ -82,7 +82,6 @@
     guile
     jfrog-cli
     jujutsu
-    keepass
     keepassxc
     lazygit
     leiningen
